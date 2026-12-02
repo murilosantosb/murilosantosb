@@ -56,11 +56,12 @@
     <td align="center" style="font-size: 12px;">SQL</td>
     <td align="center" style="font-size: 12px;">AI</td>
   </tr>
-</table>
-  <div>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-ouuan.vercel.app/api?username=murilosantosb&theme=dark&show_icons=true">
-      <img width="50%" src="https://github-readme-stats-ouuan.vercel.app/api?username=ouuan&show_icons=true">
-    </picture>
-  </div>
+</table> 
+<div align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=murilosantosb&theme=github_dark"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=murilosantosb&theme=github_dark"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=murilosantosb&theme=github_dark"/>
+</div>
+
+
  
